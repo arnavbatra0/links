@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Preview card source</title>
+<style>
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 400 900; src: url("../assets/fonts/schibsted-grotesk-latin.woff2") format("woff2"); }
+:root { --ground: #0c1411; --panel: #142019; --ink: #e7efe9; --muted: #9fb3a8; --accent: #74d3a0; --line: #22332b; --font: "Schibsted Grotesk", sans-serif; }
+* { margin: 0; box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { width: 1200px; height: 630px; overflow: hidden; background: var(--ground); color: var(--ink); font-family: var(--font); }
+.card { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 72px; align-items: center; height: 100%; padding: 0 96px; }
+img { width: 300px; height: 300px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 10px var(--panel), 0 24px 60px rgb(0 0 0 / 0.5); }
+h1 { font-size: 92px; font-weight: 800; line-height: 1; letter-spacing: -0.03em; overflow-wrap: break-word; min-width: 0; }
+p { font-size: 38px; line-height: 1.25; margin-top: 24px; color: var(--ink); }
+.url { margin-top: 48px; display: inline-block; padding: 14px 28px; border: 2px solid var(--line); border-radius: 999px; font-size: 28px; font-weight: 700; color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="../assets/arnav-face.jpg" alt="">
+  <div>
+    <h1>Arnav Batra</h1>
+    <p>I observe things that don’t add up.</p>
+    <span class="url">links.brieflyarnav.in</span>
+  </div>
+</div>
+</body>
+</html>
